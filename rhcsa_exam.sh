@@ -1,11 +1,10 @@
 #!/bin/bash
 
-# writer="冼夕淳"
+# writer="GD"
 # time="2026-9-21"
 # exam=rhcsa
-# qq=3358250438
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 冼夕淳
+# Copyright (c) 2026 GD
 # RHCSA Practice Grader
 
 
